@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEasy</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+
+<header>
+
+    <div class="logo">
+        <h2>ShopEasy</h2>
+    </div>
+
+    <div class="search-box">
+
+        <input type="text"
+        id="searchInput"
+        placeholder="Search products...">
+
+        <button onclick="searchProducts()">
+            <i class="fa fa-search"></i>
+        </button>
+
+    </div>
+
+    <div class="cart-icon">
+        <i class="fa fa-shopping-cart"></i>
+        <span id="cart-count">0</span>
+    </div>
+
+</header>
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+
+    <div class="hero-text">
+
+        <h1>Biggest Sale is Live 🔥</h1>
+
+        <p>Best Electronics, Fashion, Mobiles & More</p>
+
+        <button>Shop Now</button>
+
+    </div>
+
+</section>
+
+<!-- CATEGORIES -->
+
+<section class="categories">
+
+    <div class="category">Mobiles</div>
+    <div class="category">Laptops</div>
+    <div class="category">Shoes</div>
+    <div class="category">Fashion</div>
+    <div class="category">Watches</div>
+    <div class="category">Headphones</div>
+
+</section>
+
+<!-- PRODUCTS -->
+
+<section>
+
+    <h2 class="section-title">Trending Products</h2>
+
+    <div class="products" id="product-container"></div>
+
+</section>
+
+<!-- PRODUCT DETAILS MODAL -->
+
+<div class="modal" id="productModal">
+
+    <div class="modal-content">
+
+        <span class="close-btn"
+        onclick="closeModal()">&times;</span>
+
+        <img id="modalImage">
+
+        <h2 id="modalTitle"></h2>
+
+        <p id="modalPrice"></p>
+
+        <p id="modalDesc"></p>
+
+        <button class="buy-btn">Buy Now</button>
+
+    </div>
+
+</div>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <h3>ShopEasy</h3>
+
+    <p>Amazon / Flipkart Style E-Commerce Website</p>
+
+    <p>Made By Talari Swetha ❤️</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
